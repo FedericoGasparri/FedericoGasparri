@@ -13,6 +13,7 @@ My work focuses on quantitative methods applied to financial markets, with a par
 
 ## Selected work
 
+- [**When Does Dependence Matter?**](https://github.com/FedericoGasparri/Personal-projects/tree/main/worst-of-autocallable-dependence): paper and Python pricer on dependence modelling in worst-of autocallables
 - [**Structured Certificate Valuation**](https://github.com/FedericoGasparri/Academic-projects/tree/main/bocconi-mafinrisk/efficiency-growth-certificate): pricing of a certificate on a volatility-controlled index, with Black–Scholes and Monte Carlo
 - [**Market Regime Detection**](https://github.com/FedericoGasparri/Academic-projects/tree/main/sapienza-msc/hmm-regime-detection): Hidden Markov Models and Extreme Value Theory on the STOXX Europe 600
 - [**Binomial to Black–Scholes Convergence**](https://github.com/FedericoGasparri/Academic-projects/tree/main/sapienza-msc/crr-bs-convergence): Python option pricing library with an interactive dashboard
@@ -21,6 +22,6 @@ My work focuses on quantitative methods applied to financial markets, with a par
 ## Repositories
 
 - [**Academic Projects**](https://github.com/FedericoGasparri/Academic-projects): coursework and research from Bocconi and Sapienza
-- [**Personal Projects**](https://github.com/FedericoGasparri/Personal-projects): independent work on machine learning for financial markets
+- [**Personal Projects**](https://github.com/FedericoGasparri/Personal-projects): independent work on derivatives and machine learning for financial markets
 
 **Tools:** Python, R, Excel
